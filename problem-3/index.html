@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-20 flex justify-center">
+
+    <div class="mt-20 w-96 bg-white shadow-lg rounded-xl overflow-hidden border">
+        <div class="bg-blue-600 p-8 text-white text-center font-bold">CADT - Cambodia Academy of Digital Techonology</div>
+
+        <div class="flex bg-gray-200">
+            <button onclick="update('cambodia academy of digtal technology-a leading tech education intiiution in cambodia. we develop skilled IT professional through innovative programs in computer science, software engineering and digital innovation.')" 
+            class="flex-1 p-2 hover:bg-blue-400">About</button>
+            <button onclick="update('bachelor computer science, software engineering, IT business | master: IT management hands-on learning witih industry partnerships, research labs, and expert faculty.')" 
+            class="flex-1 p-2 border-x hover:bg-blue-400">Programs</button>
+            <button onclick="update('Contact: national road 6A prek leap, phnom penh/ (855) 23 993 274| info@cadt.edu.kh| mon-fri 8AM-5AM ; sat 8Am-12AM | www.cadt.edu.kh')"
+             class="flex-1 p-2 hover:bg-blue-400"> Contact</button>
+        </div>
+
+        <p id="default" class="p-5 text-sm">CADT is a leading tech school.</p>
+    </div>
+
+    <script>
+        function update(text) {
+            document.getElementById('default').innerText = text;
+        }
+        
+    </script>
+
+</body>
+</html>
